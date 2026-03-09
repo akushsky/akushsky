@@ -2,7 +2,7 @@
 
 - 🇮🇱 I live in Israel
 - 🐸 I'm currently working at [JFrog](https://jfrog.com/)
-- 🔧 Most of the time I write Go and Python. Sometimes TypeScript, when I need to
+- 🔧 Most of the time I write Go and Python. Sometimes Java/Kotlin and TypeScript, when I need to
 - 🐧 I'm into Linux kernel internals, AI agents, and open source
 - 🚀 I love building things that make developers' lives easier
 
@@ -15,6 +15,8 @@
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23CC0000.svg?&style=for-the-badge&logo=redis&logoColor=white)
 ![Gin](https://img.shields.io/badge/gin-%2300ADD8.svg?&style=for-the-badge&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?&style=for-the-badge&logo=spring&logoColor=white)
 
 - Frontend:
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?&style=for-the-badge&logo=typescript&logoColor=white)
